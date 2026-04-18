@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hanen Tarcheg – Industrieelektronikerin | Photovoltaik & Erneuerbare Energien. Motivierte Kandidatin sucht Ausbildung oder Einstiegsposition in Deutschland.">
+  <meta name="keywords" content="Industrieelektronikerin, Renewable Energy, Ausbildung, Photovoltaic, Germany, PVsyst, AutoCAD, Chancenkarte">
+  <meta name="author" content="Hanen Tarcheg">
+  <title>Hanen Tarcheg | Industrieelektronikerin – Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Phosphor Icons -->
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/regular/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/bold/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/fill/style.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-mark">H</span>
+        <span class="logo-text">Hanen<span class="logo-dot">.</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link" data-de="Über mich" data-en="About">Über mich</a></li>
+        <li><a href="#skills" class="nav-link" data-de="Kompetenzen" data-en="Skills">Kompetenzen</a></li>
+        <li><a href="#projects" class="nav-link" data-de="Projekte" data-en="Projects">Projekte</a></li>
+        <li><a href="#experience" class="nav-link" data-de="Erfahrung" data-en="Experience">Erfahrung</a></li>
+        <li><a href="#volunteering" class="nav-link" data-de="Ehrenamt" data-en="Volunteering">Ehrenamt</a></li>
+        <li><a href="#certifications" class="nav-link" data-de="Zertifikate" data-en="Certifications">Zertifikate</a></li>
+        <li><a href="#motivation" class="nav-link" data-de="Motivation" data-en="Motivation">Motivation</a></li>
+        <li><a href="#contact" class="nav-link" data-de="Kontakt" data-en="Contact">Kontakt</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Language Toggle -->
+        <button class="toggle-btn lang-toggle" id="langToggle" aria-label="Switch language">
+          <span class="lang-option active" data-lang="de">DE</span>
+          <span class="lang-separator">|</span>
+          <span class="lang-option" data-lang="en">EN</span>
+        </button>
+
+        <!-- Theme Toggle -->
+        <button class="toggle-btn theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="ph ph-sun" id="themeIconLight"></i>
+          <i class="ph ph-moon" id="themeIconDark" style="display:none;"></i>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badges">
+          <span class="badge badge-green" data-de="Offen für Ausbildung" data-en="Open to Ausbildung">
+            <i class="ph ph-check-circle"></i> Offen für Ausbildung
+          </span>
+          <span class="badge badge-blue" data-de="Umzugsbereit" data-en="Open to Relocation">
+            <i class="ph ph-map-pin"></i> Umzugsbereit
+          </span>
+          <span class="badge badge-amber" data-de="Sofort verfügbar" data-en="Available Immediately">
+            <i class="ph ph-clock"></i> Sofort verfügbar
+          </span>
+        </div>
+
+        <h1 class="hero-name reveal">Hanen Tarcheg</h1>
+        <p class="hero-title reveal" data-de="Industrieelektronikerin | Photovoltaik &amp; Erneuerbare Energien" data-en="Industrial Electronics Engineer | Photovoltaic &amp; Renewable Energy">Industrieelektronikerin | Photovoltaik &amp; Erneuerbare Energien</p>
+        <p class="hero-pitch reveal" data-de="Engagierte Industrieelektronikerin mit Erfahrung in der Dimensionierung eines 10-MWc-Photovoltaik-Kraftwerks. Vertraut mit PVsyst, AutoCAD und Matlab/Simulink. Suche eine Einstiegsposition im Bereich Photovoltaikanlagen in Deutschland." data-en="Dedicated Industrial Electronics Engineer with experience in designing a 10 MWp photovoltaic power plant. Proficient in PVsyst, AutoCAD, and Matlab/Simulink. Seeking an entry-level position in photovoltaic systems in Germany.">Engagierte Industrieelektronikerin mit Erfahrung in der Dimensionierung eines 10-MWc-Photovoltaik-Kraftwerks. Vertraut mit PVsyst, AutoCAD und Matlab/Simulink. Suche eine Einstiegsposition im Bereich Photovoltaikanlagen in Deutschland.</p>
+
+        <div class="hero-cta reveal">
+          <a href="#contact" class="btn btn-primary" data-de="Kontakt aufnehmen" data-en="Contact Me">
+            <i class="ph ph-envelope-simple"></i> Kontakt aufnehmen
+          </a>
+          <a href="project_autocad_certication/CV_Tarcheg_Hanen_PV_Germany.pdf" download class="btn btn-secondary" id="downloadCV" data-de="Lebenslauf herunterladen" data-en="Download CV">
+            <i class="ph ph-download-simple"></i> Lebenslauf herunterladen
+          </a>
+        </div>
+
+        <div class="hero-stats reveal">
+          <div class="stat">
+            <span class="stat-number" data-de="B2" data-en="B2">B2</span>
+            <span class="stat-label" data-de="Deutsch" data-en="German">Deutsch</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number" data-de="10 MW" data-en="10 MW">10 MW</span>
+            <span class="stat-label" data-de="PV-Projekt" data-en="PV Project">PV-Projekt</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number" data-de="Nefta" data-en="Nefta">Nefta</span>
+            <span class="stat-label" data-de="Tozeur, Tunesien" data-en="Tozeur, Tunisia">Tozeur, Tunesien</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="hero-graphic">
+          <div class="energy-ring ring-1"></div>
+          <div class="energy-ring ring-2"></div>
+          <div class="energy-ring ring-3"></div>
+          <div class="hero-icon-center">
+            <i class="ph ph-solar-panel"></i>
+          </div>
+          <div class="floating-icon fi-1"><i class="ph ph-lightning"></i></div>
+          <div class="floating-icon fi-2"><i class="ph ph-plugs-connected"></i></div>
+          <div class="floating-icon fi-3"><i class="ph ph-wind"></i></div>
+          <div class="floating-icon fi-4"><i class="ph ph-leaf"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-de="Über mich" data-en="About Me">Über mich</span>
+        <h2 class="section-title" data-de="Hintergrund &amp; Ziele" data-en="Background &amp; Goals">Hintergrund &amp; Ziele</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card reveal">
+          <div class="about-icon"><i class="ph ph-graduation-cap"></i></div>
+          <h3 data-de="Ausbildung" data-en="Education">Ausbildung</h3>
+          <p data-de="Angewandter Bachelor in Industrieelektronik am ISSIG, Gabès (2017–2020). Schwerpunkte: Industrieautomation, Schaltplanlesen, elektrische Anlagen und Leistungselektronik." data-en="Applied Bachelor's in Industrial Electronics from ISSIG, Gabès (2017–2020). Focus areas: Industrial automation, schematic reading, electrical systems, and power electronics.">Angewandter Bachelor in Industrieelektronik am ISSIG, Gabès (2017–2020). Schwerpunkte: Industrieautomation, Schaltplanlesen, elektrische Anlagen und Leistungselektronik.</p>
+        </div>
+
+        <div class="about-card reveal">
+          <div class="about-icon"><i class="ph ph-solar-panel"></i></div>
+          <h3 data-de="Leidenschaft" data-en="Passion">Leidenschaft</h3>
+          <p data-de="Begeistert von erneuerbaren Energien, insbesondere Photovoltaik. Fasziniert vom Potenzial der Solarenergie als nachhaltige Lösung für die Zukunft." data-en="Passionate about renewable energy, especially photovoltaics. Fascinated by the potential of solar energy as a sustainable solution for the future.">Begeistert von erneuerbaren Energien, insbesondere Photovoltaik. Fasziniert vom Potenzial der Solarenergie als nachhaltige Lösung für die Zukunft.</p>
+        </div>
+
+        <div class="about-card reveal">
+          <div class="about-icon"><i class="ph ph-translate"></i></div>
+          <h3 data-de="Sprachkenntnisse" data-en="Language Skills">Sprachkenntnisse</h3>
+          <p data-de="Deutsch B2 zertifiziert (Alpha Aktiv, 11/2025). Arabisch Muttersprache, Französisch und Englisch auf A2-Niveau. Ständige Verbesserung durch tägliches Üben." data-en="German B2 certified (Alpha Aktiv, 11/2025). Arabic native speaker, French and English at A2 level. Continuously improving through daily practice.">Deutsch B2 zertifiziert (Alpha Aktiv, 11/2025). Arabisch Muttersprache, Französisch und Englisch auf A2-Niveau. Ständige Verbesserung durch tägliches Üben.</p>
+        </div>
+
+        <div class="about-card reveal">
+          <div class="about-icon"><i class="ph ph-flag"></i></div>
+          <h3 data-de="Ziel" data-en="Goal">Ziel</h3>
+          <p data-de="In Deutschland arbeiten und wachsen – eine Karriere im Bereich erneuerbare Energien aufbauen. Deutschland bietet die ideale Umgebung für berufliches Wachstum." data-en="Work and grow in Germany – build a career in renewable energy. Germany offers the ideal environment for professional growth.">In Deutschland arbeiten und wachsen – eine Karriere im Bereich erneuerbare Energien aufbauen. Deutschland bietet die ideale Umgebung für berufliches Wachstum.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-de="Kompetenzen" data-en="Skills">Kompetenzen</span>
+        <h2 class="section-title" data-de="Technische &amp; persönliche Fähigkeiten" data-en="Technical &amp; Personal Skills">Technische &amp; persönliche Fähigkeiten</h2>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Technical Skills -->
+        <div class="skill-category reveal">
+          <div class="skill-category-header">
+            <i class="ph ph-wrench"></i>
+            <h3 data-de="Technische Fähigkeiten" data-en="Technical Skills">Technische Fähigkeiten</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name" data-de="AutoCAD (Zert. 2026)" data-en="AutoCAD (Cert. 2026)">AutoCAD (Zert. 2026)</span>
+                <span class="skill-level" data-de="Zertifiziert" data-en="Certified">Zertifiziert</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">PVsyst</span>
+                <span class="skill-level" data-de="Praxiserfahrung" data-en="Practical Experience">Praxiserfahrung</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="55"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">MATLAB / Simulink</span>
+                <span class="skill-level" data-de="Grundkenntnisse" data-en="Basic">Grundkenntnisse</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="35"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Proteus</span>
+                <span class="skill-level" data-de="Grundkenntnisse" data-en="Basic">Grundkenntnisse</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="35"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Arduino</span>
+                <span class="skill-level" data-de="Grundkenntnisse" data-en="Basic">Grundkenntnisse</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="30"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name" data-de="Schaltplanlesen / Verdrahtung" data-en="Schematics / Wiring">Schaltplanlesen / Verdrahtung</span>
+                <span class="skill-level" data-de="Solide Basis" data-en="Solid Foundation">Solide Basis</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Language Skills -->
+        <div class="skill-category reveal">
+          <div class="skill-category-header">
+            <i class="ph ph-globe"></i>
+            <h3 data-de="Sprachkenntnisse" data-en="Language Skills">Sprachkenntnisse</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name" data-de="Arabisch" data-en="Arabic">Arabisch</span>
+                <span class="skill-level" data-de="Muttersprache" data-en="Native">Muttersprache</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="100"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name" data-de="Deutsch" data-en="German">Deutsch</span>
+                <span class="skill-level">B2</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name" data-de="Englisch" data-en="English">Englisch</span>
+                <span class="skill-level">A2</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="25"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name" data-de="Französisch" data-en="French">Französisch</span>
+                <span class="skill-level">A2</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="25"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="skill-category reveal">
+          <div class="skill-category-header">
+            <i class="ph ph-users-three"></i>
+            <h3 data-de="Soft Skills" data-en="Soft Skills">Soft Skills</h3>
+          </div>
+          <div class="soft-skills-grid">
+            <div class="soft-skill">
+              <i class="ph ph-handshake"></i>
+              <span data-de="Teamarbeit" data-en="Teamwork">Teamarbeit</span>
+            </div>
+            <div class="soft-skill">
+              <i class="ph ph-chat-circle-text"></i>
+              <span data-de="Kommunikation" data-en="Communication">Kommunikation</span>
+            </div>
+            <div class="soft-skill">
+              <i class="ph ph-list-checks"></i>
+              <span data-de="Organisation" data-en="Organization">Organisation</span>
+            </div>
+            <div class="soft-skill">
+              <i class="ph ph-rocket-launch"></i>
+              <span data-de="Motivation" data-en="Motivation">Motivation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-de="Projekte" data-en="Projects">Projekte</span>
+        <h2 class="section-title" data-de="Abschlussprojekt" data-en="Final Project">Abschlussprojekt</h2>
+      </div>
+
+      <div class="project-showcase reveal">
+        <div class="project-card-large">
+          <div class="project-card-header">
+            <div class="project-icon"><i class="ph ph-solar-panel"></i></div>
+            <div class="project-meta">
+              <span class="project-type" data-de="Abschlussarbeit" data-en="Final Thesis">Abschlussarbeit</span>
+              <h3 data-de="Photovoltaik-Kraftwerk 10 MWc" data-en="Photovoltaic Power Plant 10 MWp">Photovoltaik-Kraftwerk 10 MWc</h3>
+            </div>
+          </div>
+
+          <div class="project-features">
+            <div class="project-feature">
+              <div class="feature-icon"><i class="ph ph-blueprint"></i></div>
+              <h4 data-de="Systemdesign" data-en="System Design">Systemdesign</h4>
+              <p data-de="Technische Dimensionierung der Photovoltaikzentrale 10 MWc mit PVsyst: Ertragsprognose, Systemauslegung, Verlustanalyse. Bei STEG, Tozeur (02–07/2020)." data-en="Technical sizing of the 10 MWp photovoltaic plant using PVsyst: yield forecast, system design, loss analysis. At STEG, Tozeur (02–07/2020).">Technische Dimensionierung der Photovoltaikzentrale 10 MWc mit PVsyst: Ertragsprognose, Systemauslegung, Verlustanalyse. Bei STEG, Tozeur (02–07/2020).</p>
+            </div>
+            <div class="project-feature">
+              <div class="feature-icon"><i class="ph ph-chart-line-up"></i></div>
+              <h4 data-de="Simulation mit PVsyst" data-en="Simulation with PVsyst">Simulation mit PVsyst</h4>
+              <p data-de="Planung des Netzanschlusses an das STEG-Stromnetz und Analyse der Produktionsdaten mit +8 % Ertragssteigerung im Simulationsmodell." data-en="Grid connection planning for the STEG power grid and production data analysis achieving +8% yield improvement in the simulation model.">Planung des Netzanschlusses an das STEG-Stromnetz und Analyse der Produktionsdaten mit +8 % Ertragssteigerung im Simulationsmodell.</p>
+            </div>
+            <div class="project-feature">
+              <div class="feature-icon"><i class="ph ph-file-doc"></i></div>
+              <h4 data-de="AutoCAD-Schaltpläne" data-en="AutoCAD Schematics">AutoCAD-Schaltpläne</h4>
+              <p data-de="Erstellung technischer Zeichnungen und Schaltpläne mit AutoCAD für Wechselrichter, Transformatoren und Schaltanlagen." data-en="Creation of technical drawings and schematics with AutoCAD for inverters, transformers, and switchgear.">Erstellung technischer Zeichnungen und Schaltpläne mit AutoCAD für Wechselrichter, Transformatoren und Schaltanlagen.</p>
+            </div>
+          </div>
+
+          <div class="project-tags">
+            <span class="tag">PVsyst</span>
+            <span class="tag">AutoCAD</span>
+            <span class="tag">Photovoltaik</span>
+            <span class="tag">STEG Tozeur</span>
+            <span class="tag">10 MWc</span>
+            <span class="tag" data-de="Netzanschluss" data-en="Grid Connection">Netzanschluss</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EXPERIENCE ===================== -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-de="Erfahrung" data-en="Experience">Erfahrung</span>
+        <h2 class="section-title" data-de="Berufserfahrung" data-en="Work Experience">Berufserfahrung</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-marker">
+            <i class="ph ph-solar-panel"></i>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 data-de="Projektingenieurin – PV-Kraftwerk 10 MWc" data-en="Project Engineer – PV Power Plant 10 MWp">Projektingenieurin – PV-Kraftwerk 10 MWc</h3>
+              <span class="timeline-date">02/2020 – 07/2020</span>
+            </div>
+            <p data-de="STEG (Société Tunisienne d'Electricité et du Gaz), Tozeur. Dimensionierung mit PVsyst, Netzanschlussplanung, AutoCAD-Schaltpläne, Wartung von Invertern und Schaltanlagen. +8 % Ertragssteigerung im Simulationsmodell." data-en="STEG (Tunisian Electricity & Gas Company), Tozeur. Sizing with PVsyst, grid connection planning, AutoCAD schematics, maintenance of inverters and switchgear. +8% yield improvement in simulation model.">STEG (Société Tunisienne d'Electricité et du Gaz), Tozeur. Dimensionierung mit PVsyst, Netzanschlussplanung, AutoCAD-Schaltpläne, Wartung von Invertern und Schaltanlagen. +8 % Ertragssteigerung im Simulationsmodell.</p>
+            <div class="timeline-tags">
+              <span class="tag-sm">PVsyst</span>
+              <span class="tag-sm">AutoCAD</span>
+              <span class="tag-sm" data-de="Netzanschluss" data-en="Grid Connection">Netzanschluss</span>
+              <span class="tag-sm" data-de="Wechselrichter" data-en="Inverters">Wechselrichter</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker">
+            <i class="ph ph-lightning"></i>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 data-de="Techniker-Praktikum – Energie- &amp; Gebäudetechnik" data-en="Technician Internship – Energy &amp; Building Systems">Techniker-Praktikum – Energie- &amp; Gebäudetechnik</h3>
+              <span class="timeline-date">06/2019 – 07/2019</span>
+            </div>
+            <p data-de="STEG, Tozeur. Diagnose und Reparatur an Niederspannungsanlagen, Installation und Verdrahtung von Elektro- und Steuerschränken, Überwachung von SPS-Anlagen, Schaltpläne erstellen mit AutoCAD." data-en="STEG, Tozeur. Diagnostics and repair of low-voltage systems, installation and wiring of electrical and control cabinets, monitoring of PLC systems, creating schematics with AutoCAD.">STEG, Tozeur. Diagnose und Reparatur an Niederspannungsanlagen, Installation und Verdrahtung von Elektro- und Steuerschränken, Überwachung von SPS-Anlagen, Schaltpläne erstellen mit AutoCAD.</p>
+            <div class="timeline-tags">
+              <span class="tag-sm" data-de="Niederspannung" data-en="Low Voltage">Niederspannung</span>
+              <span class="tag-sm" data-de="Verdrahtung" data-en="Wiring">Verdrahtung</span>
+              <span class="tag-sm" data-de="SPS" data-en="PLC">SPS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker">
+            <i class="ph ph-airplane"></i>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 data-de="Einführungspraktikum – Elektrotechnik &amp; Luftfahrt" data-en="Introductory Internship – Electrical &amp; Aviation">Einführungspraktikum – Elektrotechnik &amp; Luftfahrt</h3>
+              <span class="timeline-date">06/2017 – 07/2017</span>
+            </div>
+            <p data-de="Verwaltung für Zivilluftfahrt und Flughäfen, Tozeur. Analyse elektrischer Anlagen, Motoren und Transformatoren. Aufbau von Schalttafeln und Erkundung industrieller elektrotechnischer Umgebungen." data-en="Civil Aviation & Airports Administration, Tozeur. Analysis of electrical systems, motors, and transformers. Assembly of switchboards and exploration of industrial electrical environments.">Verwaltung für Zivilluftfahrt und Flughäfen, Tozeur. Analyse elektrischer Anlagen, Motoren und Transformatoren. Aufbau von Schalttafeln und Erkundung industrieller elektrotechnischer Umgebungen.</p>
+            <div class="timeline-tags">
+              <span class="tag-sm" data-de="Transformatoren" data-en="Transformers">Transformatoren</span>
+              <span class="tag-sm" data-de="Motoren" data-en="Motors">Motoren</span>
+              <span class="tag-sm" data-de="Schalttafeln" data-en="Switchboards">Schalttafeln</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker">
+            <i class="ph ph-factory"></i>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 data-de="Qualitätskontrolle – BIOSCA TAMARA" data-en="Quality Control – BIOSCA TAMARA">Qualitätskontrolle – BIOSCA TAMARA</h3>
+              <span class="timeline-date">04/2021</span>
+            </div>
+            <p data-de="Überwachung der Datteln-Qualität gemäß Qualitätsstandards. Entwicklung von Aufmerksamkeit für Details und systematischer Arbeitsweise in einer Lebensmittelproduktionsanlage." data-en="Monitoring date quality according to quality standards. Developed attention to detail and systematic work approach in a food production facility.">Überwachung der Datteln-Qualität gemäß Qualitätsstandards. Entwicklung von Aufmerksamkeit für Details und systematischer Arbeitsweise in einer Lebensmittelproduktionsanlage.</p>
+            <div class="timeline-tags">
+              <span class="tag-sm" data-de="Qualitätskontrolle" data-en="Quality Control">Qualitätskontrolle</span>
+              <span class="tag-sm" data-de="Detailgenauigkeit" data-en="Attention to Detail">Detailgenauigkeit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== VOLUNTEERING ===================== -->
+  <section class="section" id="volunteering">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-de="Ehrenamt" data-en="Volunteering">Ehrenamt</span>
+        <h2 class="section-title" data-de="Freiwilliges Engagement" data-en="Volunteer Work">Freiwilliges Engagement</h2>
+      </div>
+
+      <div class="volunteer-card reveal">
+        <div class="volunteer-icon">
+          <i class="ph ph-heart-straight"></i>
+        </div>
+        <div class="volunteer-content">
+          <h3 data-de="Lokaler Koordinator – TuniBless (03/2022)" data-en="Local Coordinator – TuniBless (03/2022)">Lokaler Koordinator – TuniBless (03/2022)</h3>
+          <p data-de="Koordination von Freiwilligenaktivitäten und Kommunikation zwischen Mitgliedern. Erfahrung in Organisation, Teamführung und Eigeninitiative." data-en="Coordination of volunteer activities and communication between members. Experience in organization, team leadership, and initiative.">Koordination von Freiwilligenaktivitäten und Kommunikation zwischen Mitgliedern. Erfahrung in Organisation, Teamführung und Eigeninitiative.</p>
+          <div class="volunteer-highlights">
+            <span class="highlight" data-de="Führung" data-en="Leadership"><i class="ph ph-crown-simple"></i> Führung</span>
+            <span class="highlight" data-de="Eigeninitiative" data-en="Initiative"><i class="ph ph-star"></i> Eigeninitiative</span>
+            <span class="highlight" data-de="Kommunikation" data-en="Communication"><i class="ph ph-chat-circle"></i> Kommunikation</span>
+            <span class="highlight" data-de="Organisation" data-en="Organization"><i class="ph ph-calendar-check"></i> Organisation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CERTIFICATIONS ===================== -->
+  <section class="section section-alt" id="certifications">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-de="Zertifikate" data-en="Certifications">Zertifikate</span>
+        <h2 class="section-title" data-de="Zertifizierungen" data-en="Certifications">Zertifizierungen</h2>
+      </div>
+
+      <div class="cert-grid">
+        <div class="cert-card reveal">
+          <div class="cert-icon"><i class="ph ph-certificate"></i></div>
+          <div class="cert-status completed" data-de="Zertifiziert – 03/2026" data-en="Certified – 03/2026">Zertifiziert – 03/2026</div>
+          <h3 data-de="AutoCAD-Zertifikat" data-en="AutoCAD Certificate">AutoCAD-Zertifikat</h3>
+          <p data-de="Professionelle AutoCAD-Zertifizierung von Yasso Design, Tunesien. Elektrische Schaltpläne und technische Zeichnungen." data-en="Professional AutoCAD certification from Yasso Design, Tunisia. Electrical schematics and technical drawings.">Professionelle AutoCAD-Zertifizierung von Yasso Design, Tunesien. Elektrische Schaltpläne und technische Zeichnungen.</p>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-icon"><i class="ph ph-translate"></i></div>
+          <div class="cert-status completed" data-de="Zertifiziert – 11/2025" data-en="Certified – 11/2025">Zertifiziert – 11/2025</div>
+          <h3 data-de="Deutsches Sprachzertifikat B2" data-en="German Language Certificate B2">Deutsches Sprachzertifikat B2</h3>
+          <p data-de="Offizielle B2-Sprachprüfung bestanden bei Alpha Aktiv. Zertifizierte Deutschkenntnisse auf B2-Niveau." data-en="Official B2 language exam passed at Alpha Aktiv. Certified German language proficiency at B2 level.">Offizielle B2-Sprachprüfung bestanden bei Alpha Aktiv. Zertifizierte Deutschkenntnisse auf B2-Niveau.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MOTIVATION ===================== -->
+  <section class="section motivation-section" id="motivation">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-de="Motivation" data-en="Motivation">Motivation</span>
+        <h2 class="section-title" data-de="Warum Deutschland?" data-en="Why Germany?">Warum Deutschland?</h2>
+      </div>
+
+      <div class="motivation-grid">
+        <div class="motivation-card reveal">
+          <div class="motivation-number">01</div>
+          <h3 data-de="Führend in Erneuerbaren Energien" data-en="Leader in Renewable Energy">Führend in Erneuerbaren Energien</h3>
+          <p data-de="Deutschland ist weltweit führend in der Energiewende und bietet ein ideales Umfeld für eine Karriere im Bereich erneuerbare Energien." data-en="Germany is a global leader in the energy transition and offers an ideal environment for a career in renewable energy.">Deutschland ist weltweit führend in der Energiewende und bietet ein ideales Umfeld für eine Karriere im Bereich erneuerbare Energien.</p>
+        </div>
+
+        <div class="motivation-card reveal">
+          <div class="motivation-number">02</div>
+          <h3 data-de="Ausbildungssystem" data-en="Ausbildung System">Ausbildungssystem</h3>
+          <p data-de="Das duale Ausbildungssystem in Deutschland kombiniert praktische Erfahrung mit theoretischem Wissen – der ideale Weg für meinen beruflichen Einstieg." data-en="Germany's dual Ausbildung system combines practical experience with theoretical knowledge – the ideal path for my professional entry.">Das duale Ausbildungssystem in Deutschland kombiniert praktische Erfahrung mit theoretischem Wissen – der ideale Weg für meinen beruflichen Einstieg.</p>
+        </div>
+
+        <div class="motivation-card reveal">
+          <div class="motivation-number">03</div>
+          <h3 data-de="Langfristiges Karriereziel" data-en="Long-term Career Goal">Langfristiges Karriereziel</h3>
+          <p data-de="Mein Ziel ist eine langfristige Karriere im Bereich erneuerbare Energien in Deutschland. Ich bin bereit, hart zu arbeiten, zu lernen und mich kontinuierlich weiterzuentwickeln." data-en="My goal is a long-term career in renewable energy in Germany. I am ready to work hard, learn, and continuously develop myself.">Mein Ziel ist eine langfristige Karriere im Bereich erneuerbare Energien in Deutschland. Ich bin bereit, hart zu arbeiten, zu lernen und mich kontinuierlich weiterzuentwickeln.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-de="Kontakt" data-en="Contact">Kontakt</span>
+        <h2 class="section-title" data-de="Kontakt aufnehmen" data-en="Get in Touch">Kontakt aufnehmen</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="ph ph-envelope-simple"></i></div>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:tarchhanen@gmail.com" class="contact-value">tarchhanen@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="ph ph-phone"></i></div>
+            <div>
+              <span class="contact-label" data-de="Telefon" data-en="Phone">Telefon</span>
+              <a href="tel:+21621337615" class="contact-value">+216 21 337 615</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="ph ph-linkedin-logo"></i></div>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/hanen-tarcheg/" class="contact-value" target="_blank">linkedin.com/in/hanen-tarcheg</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="ph ph-map-pin"></i></div>
+            <div>
+              <span class="contact-label" data-de="Standort" data-en="Location">Standort</span>
+              <span class="contact-value" data-de="Nefta, Tozeur, Tunesien" data-en="Nefta, Tozeur, Tunisia">Nefta, Tozeur, Tunesien</span>
+            </div>
+          </div>
+
+          <div class="contact-badges">
+            <span class="badge badge-green" data-de="Offen für Ausbildung" data-en="Open to Ausbildung">
+              <i class="ph ph-check-circle"></i> Offen für Ausbildung
+            </span>
+            <span class="badge badge-blue" data-de="Umzugsbereit" data-en="Open to Relocation">
+              <i class="ph ph-map-pin"></i> Umzugsbereit
+            </span>
+            <span class="badge badge-amber" data-de="Sofort verfügbar" data-en="Available Immediately">
+              <i class="ph ph-clock"></i> Sofort verfügbar
+            </span>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-group">
+            <label for="name" data-de="Name" data-en="Name">Name</label>
+            <input type="text" id="name" name="name" required data-placeholder-de="Ihr Name" data-placeholder-en="Your Name" placeholder="Ihr Name">
+          </div>
+          <div class="form-group">
+            <label for="email" data-de="E-Mail" data-en="Email">E-Mail</label>
+            <input type="email" id="email" name="email" required data-placeholder-de="ihre.email@beispiel.de" data-placeholder-en="your.email@example.com" placeholder="ihre.email@beispiel.de">
+          </div>
+          <div class="form-group">
+            <label for="message" data-de="Nachricht" data-en="Message">Nachricht</label>
+            <textarea id="message" name="message" rows="5" required data-placeholder-de="Ihre Nachricht..." data-placeholder-en="Your message..." placeholder="Ihre Nachricht..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" data-de="Nachricht senden" data-en="Send Message">
+            <i class="ph ph-paper-plane-tilt"></i> Nachricht senden
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-mark">H</span>
+          <span>Hanen Tarcheg</span>
+        </div>
+        <p class="footer-text" data-de="&copy; 2026 Hanen Tarcheg. Alle Rechte vorbehalten." data-en="&copy; 2026 Hanen Tarcheg. All rights reserved.">&copy; 2026 Hanen Tarcheg. Alle Rechte vorbehalten.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
